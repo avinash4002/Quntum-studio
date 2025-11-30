@@ -1,0 +1,69 @@
+{
+  "default": {
+    "opening": [
+      "Whispers of possibility gather at the horizon",
+      "Somewhere between logic and wonder, a spark forms",
+      "We begin with a question that refuses to stay quiet"
+    ],
+    "imagery": [
+      "holographic tides fold over cities of glass",
+      "data-fireflies orbit ideas still warm from the forge",
+      "clouds of qubits bloom like midnight lanterns"
+    ],
+    "twist": [
+      "a single decision refracts into countless timelines",
+      "the ordinary artifact becomes a compass for tomorrow",
+      "collaboration turns into a gravity well for insight"
+    ],
+    "cta": [
+      "Invite the curious to trace this resonance.",
+      "Document the experiment before it fades.",
+      "Let the prototype breathe in public."
+    ]
+  },
+  "space": {
+    "opening": [
+      "Orbit paths sketch loose calligraphy across the dark",
+      "Mission control counts heartbeats between stars",
+      "A silent rover hums lullabies to distant dunes"
+    ],
+    "imagery": [
+      "ion wisps braid through solar wind",
+      "galactic coral reefs glow cyan and gold",
+      "microgravity turns ideas into slow-dancing spheres"
+    ],
+    "twist": [
+      "a quantum ping returns with an unexpected echo",
+      "the astronaut's curiosity outpaces the speed of light",
+      "star-maps redraw themselves mid-mission"
+    ],
+    "cta": [
+      "Chart the unknown corridors of tonight's sky.",
+      "Tune receivers to the hush between pulses.",
+      "Send a postcard to the moon, addressed to the future."
+    ]
+  },
+  "eco": {
+    "opening": [
+      "Morning dew translates carbon into quiet music",
+      "Roots gossip beneath sidewalks about resilience",
+      "Wind turbines rehearse choreography with storms"
+    ],
+    "imagery": [
+      "lichen paints neon circuitry across bark",
+      "tidal batteries inhale and exhale with the moon",
+      "reclaimed rainwater tastes of copper and hope"
+    ],
+    "twist": [
+      "a pollinator swarm adopts a blockchain mindset",
+      "the wetland becomes a quantum sensor array",
+      "cities plant orchards on their own rooftops"
+    ],
+    "cta": [
+      "Invite neighbors to code alongside nature.",
+      "Archive today's sunlight for winter experiments.",
+      "Trade blueprints like seeds at a midnight market."
+    ]
+  }
+}
+
